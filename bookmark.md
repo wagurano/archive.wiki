@@ -2,3 +2,4 @@
 1. [보잉 보잉 갤러리](https://www.flickr.com/groups/boingboing/pool/): 재미있는 사진이나 그림을 모은 보잉 보잉의 플리커
 1. [주택 200만호 건설 이후 주택시장의 전개](http://gses.snu.ac.kr/upload_files/library/search/41%20%EC%9E%A5%EC%84%B1%EC%88%98(%EC%9E%AC).pdf): 논문 PDF
 1. [고용에 대한 애니메이션](https://www.youtube.com/watch?v=cxUuU1jwMgM)
+1. [일본의 한국어 유행어 사전](http://www.kpedia.jp/word/)
