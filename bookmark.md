@@ -3,3 +3,4 @@
 1. [주택 200만호 건설 이후 주택시장의 전개](http://gses.snu.ac.kr/upload_files/library/search/41%20%EC%9E%A5%EC%84%B1%EC%88%98(%EC%9E%AC).pdf): 논문 PDF
 1. [고용에 대한 애니메이션](https://www.youtube.com/watch?v=cxUuU1jwMgM)
 1. [일본의 한국어 유행어 사전](http://www.kpedia.jp/word/)
+1. [메스 코로나 맵](http://coronamap.com/): 공공데이타, 질병, 감염
