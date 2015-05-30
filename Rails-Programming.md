@@ -1,7 +1,9 @@
 # 레일스 프로그래밍
 
-레가시 시스템 활용
+### 레가시 시스템 활용
+
 1. https://netguru.co/blog/query-result-model-sql-tips
 
-루비 리팩토링
+### 루비 리팩토링
+
 1. http://patshaughnessy.net/2014/4/8/using-a-ruby-class-to-write-functional-code
