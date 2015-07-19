@@ -12,8 +12,16 @@
 1. 빚으로 지은 집 가계 부채는 왜 위험한가 ![](http://image.kyobobook.co.kr/images/book/large/798/l9788932916798.jpg)
 1. 주경철 대항해 시대 해상 팽창과 근대 세계의 형성 ![](http://image.kyobobook.co.kr/images/book/large/678/l9788952108678.jpg)
 1. 경제 강대국 흥망사 ![](http://image.kyobobook.co.kr/images/book/large/825/l9788972913825.jpg)
+1. 고등어와 주식, 그리고 보이지 않는 손 불확실성이 지배하는 돈과 금융시장을 말하다 ![](http://image.kyobobook.co.kr/images/book/large/355/l9788959893355.jpg)
 
 
 # 동영상
 
 1. 가계부채가 거시경제에 미치는 영향 http://public.bokeducation.or.kr/ecostudy/fridayView.do?btNo=5039&cPage=2
+
+
+# 기타
+
+1. ![](https://pbs.twimg.com/media/CKPyaqjUYAA146A.jpg:large)
+1. ![](https://pbs.twimg.com/media/CKPykgfUAAAYjjk.jpg:large)
+1. ![](https://pbs.twimg.com/media/CKPy3CbVEAArEEX.jpg:large)
