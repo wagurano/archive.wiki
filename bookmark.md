@@ -37,3 +37,10 @@
 1. FutureLearn https://www.futurelearn.com
 1. Gibbon https://gibbon.co
 출처: [1차](http://bookwormkr.tistory.com/m/post/18) [2차](https://www.facebook.com/bookworm.kr/posts/161168924046127)
+
+# 오디오북
+
+1. 오디오북카페 (서혜정) http://www.podbbang.com/ch/7420
+1. 북텔러리스트 (캐릭스 스튜디오) http://www.podbbang.com/ch/7439
+1. 책학고 놀자. (최영아, 최혜림, 최영아) http://www.podbbang.com/ch/99
+1. 소라소리 (윤소라) http://www.podbbang.com/ch/9596
