@@ -5,3 +5,5 @@
 
 A baby is born with clenched fists and a man dies with his hands open.
 두손 꼭쥐며 태어나서 손을 펴고 죽는다.
+
+에베레스트 정복 62주년 이라고 한다. 내 머리위에 올라앉은 파리도 나를 정복했다고고 생각할지 궁금하다.
