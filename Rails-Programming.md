@@ -12,3 +12,4 @@
 ### 리엑트
 
 1. http://blog.bigbinary.com/2015/07/19/using-reactjs-with-rails-actioncable.html
+1. http://braddenver.com/blog/2015/react-static-site.html
