@@ -9,7 +9,7 @@
 * Pro Git : [pdf, epub, mobi, html 포맷](http://dogfeet.github.io/articles/2012/progit.html)
 * 브랜치: [실습하면서 배우는 브랜치](http://pcottle.github.io/learnGitBranching/)
 * 깃의 정석: [Getting git right - Attlassian](http://www.slideshare.net/svenpeters/getting-git-right), 심화단계, 영어, 분량 슬라이드쉐어 200쪽
-* [[Github Forking to Pull Request]]
+* [[Github Forking to Pull Request]], [외부](https://github.com/rorlakr/rorla_api/wiki/Github-Forking-to-Pull-Request)
 * 클라이언트
   * [[SourceTree | http://www.sourcetreeapp.com]] : 윈도우 및 맥용 무료 Git GUI. 강추...^^
   * [[Tower | http://www.git-tower.com/]] : 맥용 유료($59.00. paypal 가능) Git GUI. 사용이 편리합니다.
@@ -163,6 +163,7 @@
     * [VIM 테마 설정](http://dougblack.io/words/a-good-vimrc.html)
     * [빔 플러그인 추천](https://github.com/carlhuda/janus)
     * [VIM, TMUX 사용](https://www.youtube.com/watch?v=9jzWDr24UHQ)
+    * [게임으로 배우는 VIM](http://vim-adventures.com/) [동영상](https://www.youtube.com/watch?v=4pvK0oXBkjA)
 
 
 ## 프론트 엔드 개발
