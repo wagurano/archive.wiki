@@ -76,6 +76,7 @@
   * [투두 리스트](http://www.arubystory.com/p/tutorials.html) 할일 목록 만드는 예시, 영어
   * [12주 동안 프로젝트 12개](https://mackenziechild.me/12-in-12/) 레딧, 블로그, 요리법, 할일 목록, 구인 게시판 등 실습
   * [블로그 만들기](http://tutorials.jumpstartlab.com/projects/blogger.html) 입문단계, 영어
+  * [책 후기 사이트 만들기](https://www.youtube.com/playlist?list=PLsyJtAEU4pGw3PCKAA4POHK6C2G2nnpLF)
 * 온라인 책
   * [오브젝트 온 레일스](http://objectsonrails.com/)
   * [빅 팻 레일스](http://www.bigfatrails.com) [저장된 페이지](https://web.archive.org/web/20140409042612/http://www.bigfatrails.com/book/)
